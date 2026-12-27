@@ -7,7 +7,7 @@ result. Damage, money, items, quests, and places live in a database, so the AI c
 
 ![One turn: the player attacks, the backend calculates the fight, the AI narrates it](images/turn.gif)
 
-*One recorded turn, played in German. Interface and narrator can be switched between German and English.*
+*One recorded turn, played in German. The narrator brought the goblins into the story, the player only reacts. Interface and narrator can be switched between German and English.*
 
 > **This repository shows the project without its source code.** The code is in a private repository.
 > Access is available on request, for example for a job application.
@@ -46,6 +46,10 @@ flowchart TD
 **Tool calling with guard rails.** The model works with 49 tools. A policy layer decides which of them are available in
 the current situation, limits rewards, and rejects impossible actions. Every turn starts with a tool decision, so an
 action cannot be told without being processed.
+
+**The player acts, the world answers.** Writing *"two bandits block our way"* or *"I take her hidden necklace"* does not
+make them exist. The backend refuses enemies that only the player claims, and decides once whether somebody owns a
+thing. People have a will of their own: whoever is insulted or attacked may throw the player out or strike back.
 
 **Checked narration.** If the text claims a dead enemy, a payment, or a new item that no tool confirmed, the draft goes
 back to the model. After two failed repairs, the unconfirmed sentences are removed.
