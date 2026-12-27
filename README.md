@@ -7,7 +7,7 @@ result. Damage, money, items, quests, and places live in a database, so the AI c
 
 ![One turn: the player attacks, the backend calculates the fight, the AI narrates it](images/turn.gif)
 
-*One recorded turn, played in German. The narrator answers in the language of the player.*
+*One recorded turn, played in German. Interface and narrator can be switched between German and English.*
 
 > **This repository shows the project without its source code.** The code is in a private repository.
 > Access is available on request, for example for a job application.
@@ -74,6 +74,7 @@ levelling speed, and prices, so balancing is based on numbers.
 - Quests with tracked goals, merchants, teachers, theft, travel, and an in-game calendar
 - Equipment slots, containers with volume and weight, and lasting status effects
 - A normal mode, and a hardcore mode in which death is final
+- German and English, switchable for the interface and the narrator
 
 ![Game page with character, chat, running combat, quests, and equipment](images/game.png)
 
@@ -86,7 +87,7 @@ HTML, CSS, JavaScript · Docker Compose
 
 ## Status
 
-The game is playable and in active development. Planned next: a language setting for chat and interface.
+The game is playable and in active development.
 
 ## Contact
 
