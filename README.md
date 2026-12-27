@@ -86,8 +86,7 @@ HTML, CSS, JavaScript · Docker Compose
 
 ## Status
 
-The game is playable and in active development. Planned next: a language setting for the interface and, for version 2.0,
-turn-based multiplayer for small groups.
+The game is playable and in active development. Planned next: a language setting for chat and interface.
 
 ## Contact
 
